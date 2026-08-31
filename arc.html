@@ -100,7 +100,6 @@ function tick() {
   const fs = !!document.fullscreenElement;
   const pl = !!document.pointerLockElement;
   evid.textContent = `t=${(now()/1000).toFixed(2)}s  fullscreen=${fs ? 'YES' : 'no'}  pointerLock=${pl ? 'yes' : 'no'}`;
-  document.title = `FS=${fs?1:0} PL=${pl?1:0}`;
   raf = requestAnimationFrame(tick);
 }
 
